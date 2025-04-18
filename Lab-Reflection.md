@@ -1,0 +1,6 @@
+1. What have you learned about managing requirements collaboratively?
+Throughout the lab, I’ve learned that managing requirements collaboratively requires clear communication, mutual understanding, and continuous coordination. It’s not just about listing features — it’s about making sure everyone interprets them the same way, prioritizes them effectively, and understands their impact on the project. Tools like GitHub enable a shared space where ideas can be discussed, refined, and tracked. Collaborating in this way also made it clear how valuable early feedback and documentation are in avoiding misunderstandings and scope creep later on.
+
+2. Challenges faced using GitHub as a requirement tool
+While GitHub is powerful for version control and collaboration, using it as a requirement management tool came with its challenges. Structuring requirements in issues or discussions sometimes felt messy and unorganized. It was also difficult to track changes or link them to specific features or decisions unless we were extremely disciplined with labels and comments. Additionally, GitHub lacks some built-in features for requirement prioritization or traceability, which made it harder to maintain a clear overview without using third-party integrations or manual workarounds.
+
